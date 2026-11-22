@@ -120,3 +120,7 @@ a & b & c == k
 **Generalization:** If every consecutive pair in a chain has AND equal to the same `k`, the AND of the entire chain is also `k`.
 
 **Condition:** All pairwise AND results must equal the same `k`.
+
+## Modifying prefix and suffix
+
+When operations modify prefixes and suffixes, investigate whether the untouched middle portion must satisfy the a certain criteria (Example: Contiguous).
