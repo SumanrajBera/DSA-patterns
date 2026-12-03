@@ -124,3 +124,14 @@ a & b & c == k
 ## Modifying prefix and suffix
 
 When operations modify prefixes and suffixes, investigate whether the untouched middle portion must satisfy the a certain criteria (Example: Contiguous).
+
+### Queue (FIFO — First In, First Out)
+- Processes elements in order of arrival (insertion order).
+- **Enqueue:** Insert at rear — O(1).
+- **Dequeue:** Remove from front — O(1).
+- **Peek:** Access front element — O(1).
+
+**When to use:**
+- BFS (level-order traversal in trees/graphs).
+- Task scheduling and request processing.
+- Buffering incoming data.
