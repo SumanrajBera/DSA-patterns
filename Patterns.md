@@ -148,3 +148,21 @@ When operations modify prefixes and suffixes, investigate whether the untouched 
 - Network and streaming buffers.
 - Producer-Consumer problems.
 - Fixed-size buffering systems.
+
+
+### Deque (Double-Ended Queue)
+
+- Allows insertion and deletion from both ends.
+- Common implementation: Doubly Linked List (head + tail).
+- Each node maintains prev and next pointers.
+
+**Operations:**
+- pushFront / pushBack — O(1)
+- popFront / popBack — O(1)
+- peekFront / peekBack — O(1)
+
+**When to use:**
+- Sliding Window Maximum/Minimum.
+- Palindrome checking.
+- 0-1 BFS.
+- Processing elements from both ends.
