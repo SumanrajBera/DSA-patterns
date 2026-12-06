@@ -127,9 +127,9 @@ When operations modify prefixes and suffixes, investigate whether the untouched 
 
 ## Queue (FIFO — First In, First Out)
 - Processes elements in order of arrival (insertion order).
-- **Enqueue:** Insert at rear — O(1).
-- **Dequeue:** Remove from front — O(1).
-- **Peek:** Access front element — O(1).
+- **Enqueue:** Insert element in the queue
+- **Dequeue:** Remove element from the queue
+- **Peek:** Access element at front or rear depending on the type.
 
 **When to use:**
 - BFS (level-order traversal in trees/graphs).
